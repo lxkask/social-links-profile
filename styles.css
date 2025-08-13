@@ -5,7 +5,7 @@
   --white: hsl(0, 0%, 100%);
   --green: hsl(75, 94%, 57%);
 
-  font-size: clamp(14px, 1.4vw, 15px);
+  font-size: clamp(0.875rem, 1.4vw, 0.938rem); 
   font-family: 'Inter', sans-serif;
 }
 
@@ -95,4 +95,10 @@ body {
 .social-links button:hover {
   background-color: var(--green);
   color: var(--grey-900);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-links button {
+    transition: none;
+  }
 }
