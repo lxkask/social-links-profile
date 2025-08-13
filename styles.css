@@ -1,0 +1,98 @@
+:root {
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+  --white: hsl(0, 0%, 100%);
+  --green: hsl(75, 94%, 57%);
+
+  font-size: clamp(14px, 1.4vw, 15px);
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--grey-900);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  padding: clamp(1rem, 4vh, 3rem) 0; /* větší mezera nahoře/dole */
+}
+
+.card {
+  background-color: var(--grey-800);
+  border-radius: clamp(1rem, 1.5vw, 1.25rem);
+  padding: clamp(1.5rem, 3vw, 2rem);
+  width: clamp(20rem, 70vw, 26rem); /* zpátky blíž k původní šířce */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.profile__image {
+  border-radius: 50%;
+  width: clamp(5rem, 10vw, 6rem);
+  height: clamp(5rem, 10vw, 6rem);
+  object-fit: cover;
+}
+
+.profile__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 95%;
+}
+
+.profile__name {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 700;
+  color: var(--white);
+}
+
+.profile__location {
+  font-size: clamp(0.8rem, 1.3vw, 0.875rem);
+  color: var(--green);
+  margin: clamp(0.4rem, 0.8vw, 0.5rem) 0;
+  font-weight: 700;
+}
+
+.profile__bio {
+  font-size: clamp(0.8rem, 1.3vw, 0.875rem);
+  color: var(--white);
+  margin: clamp(1rem, 1.5vw, 1.5rem) 0 clamp(0.75rem, 1vw, 1rem);
+}
+
+.social-links {
+  display: flex;
+  gap: clamp(0.75rem, 1vw, 1rem);
+  flex-direction: column;
+  list-style: none;
+  width: 100%;
+}
+
+.social-links button {
+  background-color: var(--grey-700);
+  border: none;
+  border-radius: clamp(0.4rem, 0.6vw, 0.5rem);
+  padding: clamp(0.7rem, 1vw, 0.875rem);
+  color: var(--white);
+  cursor: pointer;
+  width: 100%;
+  font-size: clamp(0.8rem, 1vw, 0.875rem);
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-links button:hover {
+  background-color: var(--green);
+  color: var(--grey-900);
+}
